@@ -1,6 +1,7 @@
  Welcome to the Grupo_TSDWAD_2do_Semestre wiki!
 
 Participantes:
+
 • [marcoscordobaa.mc@gmail.com](mailto:marcoscordobaa.mc@gmail.com) Marcos Córdoba https://github.com/Markitohh
 • [valeangelett11@gmail.com](mailto:valeangelett11@gmail.com) Valentina Angeletti https://github.com/ValeAngeletti
 • [Florencianoelcarrillo@gmail.com](mailto:Florencianoelcarrillo@gmail.com) Florencia Noel Carrillo https://github.com/FlorenciaCarrillo
