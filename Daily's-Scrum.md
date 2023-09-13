@@ -1,3 +1,7 @@
 **### Daily Scrum - Fecha: 6//9/2023**
 
 En esta daily se incorporaron los compañeros que no pudieron estar en la ceremonia Scrum, se revisaron las tareas asignadas al principio, fueron realizadas con éxito y asignamos nuevas en relacion de estilo y responsive (CSS/Boostrap).
+
+**### Daily Scrum - Fecha: 9//9/2023**
+
+En esta daily revisamos los avances, implementamos el merge con milestone y se asignaron nuevas tareas.
