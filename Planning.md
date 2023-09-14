@@ -9,6 +9,8 @@ Participantes:
 * Marcos Córdoba (Markitohh) - Desarrollador
 * Romina Andrade (Romina-Andrade)- Desarrollador
 * Sebastian Busso (Sebabusso)- Desarrollador
+* Julian Pino (JMP2023) - Desarrollador
+* Valentina Balladares (valenblls19) - Desarrollador
 
 
 En esta reunión abordamos el tema principal de la definición del producto a trabajar, su nombre y pequeña reseña (Un Pet-shop), además asignamos tareas para empezar a trabajar el Frontend de la página. 
