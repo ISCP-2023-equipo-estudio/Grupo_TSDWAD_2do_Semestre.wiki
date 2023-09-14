@@ -1,4 +1,4 @@
-# Scrum Planning Meeting.
+# Scrum Planning Meeting SPRINT 1.
 Fecha: 2 de septiembre de 2023.
 
 Participantes:
