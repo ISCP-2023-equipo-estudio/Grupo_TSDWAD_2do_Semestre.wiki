@@ -20,3 +20,14 @@ Florencia Carillo (FlorenciaCarrillo)- Desarrollador , Julian Pino (JMP2023) - D
 Fecha: 9 de octubre de 2023.
 
 
+Participantes:
+
+* Florencia Castelucci (FlorCastelucci) - Scrum Master
+* Florencia Carillo (FlorenciaCarrillo)- Desarrollador- Desarrollador
+* Emiliano Arce (emiliano1191) - Desarrollador
+* Valentina Balladares (valenblls18) - Desarrollador
+* Romina Andrade (Romina-Andrade)- Desarrollador
+* Sebastian Busso (Sebabusso)- Desarrollador
+
+En esta scrum planning para el sprint 2 abordamos primeramente las pocas cosas que quedaron pendientes a corregir del sprint 1, luego armamos el milestone y tablero de proyecto correspondiente a esta instancia para poder armar las issues asi repartiendo una tarea a realizar para la semana c/u incluyendo los que no estaban presentes que les tocó lo que sobraba. Acordamos una fecha limite antes de la semana del 16 para entregar el trabajo que les toco a cada uno. 
+
